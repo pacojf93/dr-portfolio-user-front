@@ -3,7 +3,7 @@ import { NavLink } from 'react-router'
 const Navbar = () => {
   return (
     <>
-      <nav className='navbar navbar-expand-lg bg-primary'>
+      <nav className='navbar navbar-expand-lg bg-light navbar-light'>
         <div className='container-fluid'>
           <a className='navbar-brand' href='/'>
             Dr.'s name

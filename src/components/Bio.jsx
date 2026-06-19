@@ -1,7 +1,7 @@
 const Bio = () => {
   return (
     <>
-      <div className='container-fluid py-4'>
+      <div className='container-fluid py-4 bg-primary'>
         <h1 className='display-1 fw-bold'>Dr's bio</h1>
         <p className='lead'>This is a mock of the doctor's bio</p>
       </div>
